@@ -1,0 +1,641 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background-color: #77afe4;
+}
+
+/* Navbar */
+
+header{
+    width: 100%;
+    background-color: white;
+    padding: 20px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: bold;
+    color: rgb(147, 241, 241);
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+/* Home */
+
+.home{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px;
+}
+
+.home-image img{
+    width: 400px;
+}
+
+.home-text{
+    width: 500px;
+}
+
+.home-text h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.home-text p{
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    border: 2px solid teal;
+    background-color: white;
+    color: teal;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Counter */
+
+.counter{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.box{
+    width: 250px;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid teal;
+    text-align: center;
+}
+
+.box i{
+    font-size: 40px;
+    color: teal;
+    margin-bottom: 15px;
+}
+
+.box h1{
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* Services */
+
+.services{
+    padding: 50px;
+}
+
+.title{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+
+.service-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 350px;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid teal;
+}
+
+.card i{
+    font-size: 50px;
+    color: teal;
+    margin-bottom: 20px;
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
+
+.card p{
+    font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+/* About */
+
+.about{
+    padding: 50px;
+}
+
+.about-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img{
+    width: 500px;
+}
+
+.about-text{
+    width: 600px;
+}
+
+.about-text h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.about-text p{
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+/* Doctors */
+
+.doctors{
+    padding: 50px;
+}
+
+.doctor-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.doctor-card{
+    width: 400px;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid teal;
+    text-align: center;
+}
+
+.doctor-card img{
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    border: 2px solid teal;
+}
+
+.doctor-card h2{
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.doctor-card p{
+    font-size: 22px;
+    color: teal;
+    margin: 10px 0 20px;
+}
+
+.icons i{
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border: 2px solid teal;
+    color: teal;
+    font-size: 20px;
+    margin: 5px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+}
+
+/* Appointment Section */
+
+.appointment{
+    width: 90%;
+    margin: auto;
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image img{
+    width: 350px;
+}
+
+.form-box{
+    width: 420px;
+    border: 2px solid teal;
+    padding: 30px;
+    border-radius: 10px;
+    background: white;
+}
+
+.form-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+form input{
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid teal;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button{
+    width: 180px;
+    padding: 12px;
+    border: none;
+    background: teal;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+}
+
+form button:hover{
+    background: darkcyan;
+
+    /* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    width: 100%;
+    height: 80px;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 600;
+    color: #444;
+}
+
+.logo i{
+    color: #16c2b4;
+    margin-right: 5px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #666;
+    margin-left: 28px;
+    font-size: 18px;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #16c2b4;
+}
+
+/* ================= REVIEW SECTION ================= */
+
+.review-section{
+    width: 100%;
+    padding: 60px 8%;
+}
+
+.review-section h1{
+    text-align: center;
+    font-size: 62px;
+    color: #333;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.review-section h1 span{
+    color: #16c2b4;
+}
+
+.review-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.review-card{
+    width: 420px;
+    background: white;
+    border: 2px solid #16c2b4;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* TOP PART */
+
+.top-part{
+    background: #16c2b4;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 80px;
+    border-bottom-left-radius: 50% 18%;
+    border-bottom-right-radius: 50% 18%;
+}
+
+.top-part img{
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+.top-part h2{
+    color: white;
+    margin-top: 15px;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+.stars{
+    margin-top: 8px;
+}
+
+.stars i{
+    color: white;
+    font-size: 18px;
+    margin: 0 2px;
+}
+
+/* BOTTOM PART */
+
+.bottom-part{
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.bottom-part p{
+    color: #777;
+    font-size: 20px;
+    line-height: 38px;
+    font-weight: 400;
+}
+
+/* ================= BLOG SECTION ================= */
+
+.blog-section{
+    width: 100%;
+    padding: 40px 7% 70px;
+}
+
+.blog-section h1{
+    text-align: center;
+    font-size: 62px;
+    color: #333;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.blog-section h1 span{
+    color: #16c2b4;
+}
+
+.blog-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.blog-card{
+    width: 420px;
+    background: white;
+    border: 2px solid #16c2b4;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.blog-card img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.blog-content{
+    padding: 20px;
+}
+
+/* BLOG INFO */
+
+.blog-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #777;
+    font-size: 17px;
+}
+
+.blog-info i{
+    color: #16c2b4;
+    margin-right: 5px;
+}
+
+/* BLOG TITLE */
+
+.blog-content h2{
+    font-size: 34px;
+    color: #333;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+/* BLOG TEXT */
+
+.blog-content p{
+    color: #777;
+    font-size: 19px;
+    line-height: 34px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.blog-content button{
+    padding: 10px 22px;
+    background: white;
+    border: 2px solid #16c2b4;
+    border-radius: 6px;
+    color: #16c2b4;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.blog-content button i{
+    margin-left: 8px;
+}
+
+.blog-content button:hover{
+    background: #16c2b4;
+    color: white;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+    width: 100%;
+    background: white;
+    padding: 60px 7%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box{
+    width: 250px;
+}
+
+.footer-box h2{
+    color: #333;
+    font-size: 38px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.footer-box a{
+    display: block;
+    text-decoration: none;
+    color: #777;
+    font-size: 22px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.footer-box a i{
+    color: #16c2b4;
+    margin-right: 10px;
+}
+
+.footer-box a:hover{
+    color: #16c2b4;
+    padding-left: 5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .review-card,
+    .blog-card{
+        width: 100%;
+        max-width: 420px;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    nav{
+        margin-top: 15px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .review-section h1,
+    .blog-section h1{
+        font-size: 42px;
+    }
+
+    .footer{
+        justify-content: center;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .review-section h1,
+    .blog-section h1{
+        font-size: 34px;
+    }
+
+    .top-part h2{
+        font-size: 28px;
+    }
+
+    .blog-content h2{
+        font-size: 28px;
+    }
+
+    .bottom-part p,
+    .blog-content p{
+        font-size: 17px;
+        line-height: 30px;
+    }
+
+    .footer-box h2{
+        font-size: 30px;
+    }
+
+    .footer-box a{
+        font-size: 19px;
+    }
+
+}
